@@ -110,6 +110,10 @@ Período | Receita | VP Receita | Despesa | VP Despesa
 23 | R$ 430.555,56 | R$ 339.199,39 | R$ 200.000,00 | R$ 157.563,59
 24 | R$ 416.666,67 | R$ 324.871,34 | R$ 200.000,00 | R$ 155.938,24
 
+Custo de Marketing
+
+Para calcular quanto deve ser gasto com o marketing foi levado em consideração a ferramenta [Google ADS](https://ads.google.com/home/), onde gastar 6000 por mês vai trazer ao negócio em média de 5.140 a 10.060 cliques por mês e levando em conta um conversão de 1 a 2%.
+
 ![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/ec68a2b5-825b-4ab5-9286-c2c6b39f92b0)
 
 
