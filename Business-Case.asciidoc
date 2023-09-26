@@ -1,4 +1,26 @@
 
+                                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                          
+
+
+
+
                                             Desenvolvimento do sistema de gestão comercial
 
 
@@ -9,6 +31,8 @@
 
 
                                                              Business Case
+
+
  
 Sumário Executivo:
 O presente Business Case é destinado a analisar a criação do projeto de desenvolvimento do sistema de gestão comercial.
