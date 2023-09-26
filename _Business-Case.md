@@ -1,11 +1,11 @@
   
 
-                                                 Desenvolvimento do sistema de gestão comercial
+                                          Desenvolvimento do sistema de gestão comercial
 
 
 
 
-                                                             BUSINESS CASE
+                                                        BUSINESS CASE
 
 
 
@@ -39,8 +39,7 @@ para aumentar a base de clientes de nossa empresa, e, assim, aumentar os lucros 
 Há de se reconhecer, também, que, atuando em diferentes nichos, pode-se reduzir os riscos de um sistema ter suas receitas reduzidas.
 
 Também pode-se considerar a capacidade da receita de um sistema em pleno funcionamento poder alimentar novos projetos em desenvolvimento, bem como
-
- dar a capacidade da empresa de finalizar o suporte para sistemas legados.
+dar a capacidade da empresa de finalizar o suporte para sistemas legados.
 
 
 
