@@ -72,6 +72,17 @@ O segundo risco é inerente à segurança dos dados dos clientes, no quesito de 
 O terceiro risco é a baixa adesão dos clientes à nossa solução. O impacto é alto, pois infere em custos de produção sem retorno, a probabilidade é baixa, pois é possível mitigar esse risco com uma estratégia de marketing.
 
 
+Modelos econômicos
+
+Para o cálculo dos índices, consideramos a taxa de juros de 13,25% a.a., o que equivale a 1,0423% a.m.
+Consideramos, também, um churn rate de 1/3 por ano. Um custo de aquisição de clientes de R$ 100,00. E um lifetime de R$ 1.800,00, considerando um custo mensal de R$ 50,00 por cliente.
+Está sendo considerado que um cliente ficará conosco em torno de 3 anos. A partir do 12º mês é considerada a adesão dos primeiros clientes. A partir do 18º mês, é considerado o início do churn rate.
+
+Valor presente líquido
+
+De acordo com a tabela abaixo, o VPL é calculado em R$ 1.860.746,21
+
+
 
 
 
