@@ -115,6 +115,15 @@ Período | Receita | VP Receita | Despesa | VP Despesa
 ![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/6597833c-4e23-4cb2-b01c-99330bc606cf)
 
 
+Período de retorno
+
+De acordo com a tabela já analisada, o período de retorno é de 16 meses.
+
+Índice Custo-Benefício
+
+O índice custo-benefício calculado é de 1,78.
+
+
 
 
 
