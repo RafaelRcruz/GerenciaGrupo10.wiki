@@ -1,1 +1,1 @@
-Welcome to the GerenciaGrupo10 wiki!
+Olá esse é o Grupo 10 de Gerência do CEFET/RJ
