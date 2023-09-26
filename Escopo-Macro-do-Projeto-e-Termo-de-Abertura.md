@@ -44,7 +44,9 @@ O cronograma está em meses, a partir do início do projeto.
 Os principais critérios de aceitação e término do projeto são:
 
 ●	O sistema estar utilizável, tendo sido aprovado pela fase de testes
+
 ●	O sistema estar implementado na infraestrutura da empresa
+
 ●	A equipe de suporte de TI conhecer os recursos do sistema, bem como os procedimentos de resolução de problema mais comuns
 
 6.	Recursos disponíveis
@@ -52,7 +54,9 @@ Os principais critérios de aceitação e término do projeto são:
 Os principais recursos da empresa:
 
 ●	Infraestrutura de TI já utilizada em outros sistemas.
+
 ●	Expertise da equipe de desenvolvimento, que já participou de outros projetos.
+
 ●	O grau de aceitação das soluções da empresa.
 
 
