@@ -112,6 +112,9 @@ Período | Receita | VP Receita | Despesa | VP Despesa
 
 ![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/ec68a2b5-825b-4ab5-9286-c2c6b39f92b0)
 
+![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/6597833c-4e23-4cb2-b01c-99330bc606cf)
+
+
 
 
 
