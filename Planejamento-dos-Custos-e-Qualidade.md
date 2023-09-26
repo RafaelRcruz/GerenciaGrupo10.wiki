@@ -17,7 +17,6 @@
 
 
 
-![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/bd26942c-1237-4965-b1b0-4fcb2ffd57ed)
 ![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/c629d9db-fee5-40b5-bbfd-2415bdf90bb4)
 
 
