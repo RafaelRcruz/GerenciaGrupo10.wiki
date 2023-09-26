@@ -60,7 +60,16 @@ Os principais custos do projeto são:
 
 ●	Marketing
 
-Podemos estimar os custos no seguinte 
+Benefícios
+
+O primeiro benefício é o capital dos clientes que utilizarão os softwares.
+Outro benefício é o conhecimento maior do comportamento dos clientes, o que pode gerar melhores decisões estratégicas na empresa no futuro.
+
+Riscos
+
+O primeiro risco é a dificuldade do desenvolvimento do software. O impacto é médio, pois gerará demora da capacidade de capitalizar e o aumento de custos de produção, porém a probabilidade do mesmo é baixa, devido a expertise da equipe.
+O segundo risco é inerente à segurança dos dados dos clientes, no quesito de perda de dados, e possíveis vazamentos. O impacto é alto, pois incorre em perda de dados dos clientes, questões judiciais e perda da confiança da empresa, e o risco é baixo, pois a nossa empresa já presta este tipo de serviço. Também existe a mitigação de ter uma equipe de TI que mantenha a operacionalidade e segurança da infraestrutura.
+O terceiro risco é a baixa adesão dos clientes à nossa solução. O impacto é alto, pois infere em custos de produção sem retorno, a probabilidade é baixa, pois é possível mitigar esse risco com uma estratégia de marketing.
 
 
 
