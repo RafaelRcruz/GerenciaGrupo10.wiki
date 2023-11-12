@@ -39,3 +39,6 @@ Análise Quantitativa de Riscos
 
 ![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/977ad6ff-1ac0-4b43-b6a5-ddc5fc5fb2bd)
 
+
+![](https://github.com/RafaelRcruz/GerenciaGrupo10/blob/main/An%C3%A1lise%20Quantitativa%20de%20Riscos%202.pdf)
+
