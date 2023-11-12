@@ -14,7 +14,7 @@
 
 
 
-
+https://github.com/RafaelRcruz/GerenciaGrupo10/blob/main/An%C3%A1lise%20Quantitativa%20de%20Riscos%202.pdf
 
 
 
@@ -27,7 +27,6 @@ Estrutura Analítica de Custos e Riscos
 
 Impactos e Probabilidades
 
-![image](https://github.com/RafaelRcruz/GerenciaGrupo10/assets/145867544/7c7a3821-978d-402e-83a7-4fd8143d4777)
 
 
 
